@@ -44,7 +44,7 @@ While split-lock mitigation was added to the kernel with good intent - to enforc
 An app for setting up steering wheels for gaming on Linux. I recommend taking a loot at their repository linked above to check if your device is compatible with it. The necessary udev rules for it to work are set up with the app when you choose its option.
 
 ## [WiVRn](https://github.com/WiVRn/WiVRn)
-WiVRn wirelessly connects a standalone VR headset to a Linux computer. You can then play PCVR games on the headset while processing is done on the computer. It supports a wide range of headsets such as Quest 1 / 2 / Pro / 3 / 3S, Pico Neo 4, HTC Vive Focus 3, HTC Vive XR elite and most other Android based headsets. The necessary udev rules for it to work are set up with the app when you choose its option.
+WiVRn wirelessly connects a standalone VR headset to a Linux computer. You can then play PCVR games on the headset while processing is done on the computer. It supports a wide range of headsets such as Quest 1 / 2 / Pro / 3 / 3S, Pico Neo 4, HTC Vive Focus 3, HTC Vive XR elite and most other Android based headsets.
 
 ## Custom WINE runners
 
