@@ -26,7 +26,7 @@ A flatpak app that allows you to play Roblox. It does so by running the Android 
 Allows you to play Minecraft: Bedrock Edition a.k.a. Minecraft for Windows on Linux. Some people enjoy it better than Java Edition, so there you have it. Requires you to have the Android app purchased on your Google account's Play Store.
 
 ## Lossless Scaling on Linux - [LSFG-VK](https://github.com/PancakeTAS/lsfg-vk)
-Installs a compatibility layer for the famous Lossless Scaling on Linux. It still requires you to have Lossless Scaling for Windows to work.
+Installs a compatibility layer for the famous Lossless Scaling on Linux. It still requires you to have Lossless Scaling for Windows to work, and I recommend checking their wiki for configuration and usage instructions.
 
 ## Gamemode
 A library containing a series of enhancements and tweaks for gaming using process priorities and kernel performance scheduler triggers. It comes by default on Fedora, and is not compatible with `ananicy-cpp` used in CachyOS - so you should avoid installing it if you're using that operating system.
