@@ -25,4 +25,4 @@ CachyOS uses many custom-made Systemd configuration files for a variety of reaso
 Adds support for installing and running flatpaks on your system, if it doesn't already have that onboard. It will also install `gnome-software` with the necessary plugin to install flatpaks from GUI if you're on Ubuntu. 
 
 ## Fix - *'<program> is not responding'* prompts on Gnome
-They are very annoying and lead to a lot of confusion, making people sometimes believe their computer has an issue when it isn't - it's just Gnome's tolerance for unresponsiveness on apps being excessively tight. Giving apps 20 seconds to load instead of just the 5 they have by default makes the problematic behaviour disappear, while keeping the desired prompt in case an app *actually* crashes.
+They are very annoying and lead to a lot of confusion, making people sometimes believe their computer has an issue when it doesn't - it's just Gnome's tolerance for unresponsiveness on apps being excessively tight. Giving apps 20 seconds to load instead of just the 5 they have by default makes the problematic behaviour disappear, while keeping the desired prompt in case an app *actually* crashes.
