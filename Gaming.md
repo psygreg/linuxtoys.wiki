@@ -41,10 +41,10 @@ A patch of my own authorship, that **increases the maximum shader cache size glo
 While split-lock mitigation was added to the kernel with good intent - to enforce better practices for developers - they will cause performance issues on some older apps and games, specially the ones made by Playstation Studios. As that mitigation isn't for security purposes, it is safe to disable.
 
 ## [Oversteer](https://github.com/berarma/oversteer)
-An app for setting up steering wheels for gaming on Linux. I recommend taking a loot at their repository linked above to check if your device is compatible with it. 
+An app for setting up steering wheels for gaming on Linux. I recommend taking a loot at their repository linked above to check if your device is compatible with it. The necessary udev rules for it to work are set up with the app when you choose its option.
 
 ## [WiVRn](https://github.com/WiVRn/WiVRn)
-WiVRn wirelessly connects a standalone VR headset to a Linux computer. You can then play PCVR games on the headset while processing is done on the computer. It supports a wide range of headsets such as Quest 1 / 2 / Pro / 3 / 3S, Pico Neo 4, HTC Vive Focus 3, HTC Vive XR elite and most other Android based headsets.
+WiVRn wirelessly connects a standalone VR headset to a Linux computer. You can then play PCVR games on the headset while processing is done on the computer. It supports a wide range of headsets such as Quest 1 / 2 / Pro / 3 / 3S, Pico Neo 4, HTC Vive Focus 3, HTC Vive XR elite and most other Android based headsets. The necessary udev rules for it to work are set up with the app when you choose its option.
 
 ## Custom WINE runners
 
