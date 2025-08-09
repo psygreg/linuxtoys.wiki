@@ -1,5 +1,5 @@
 # TL;DR
-Most of these applications are installed as flatpaks, as for a professional environment their consistency is highly desirable and the sandboxing causes no issues. GIMP will offer to set up [PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) alongside it. DaVinci Resolve has two methods of installation - natively in the host system, or with [DaVinciBox](https://github.com/zelikos/davincibox) (recommended) - for both its versions; *the Studio version still requires you having purchased it from Blackmagic Design, this will just install their software for you*. 
+Most of these applications are installed as flatpaks, as for a professional environment their consistency is highly desirable and the sandboxing causes no issues. GIMP will offer to set up [PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) alongside it. DaVinci Resolve has two methods of installation - natively in the host system, or with [DaVinciBox](https://github.com/zelikos/davincibox) (recommended) - for both its versions; *the Studio version still requires you having purchased it from Blackmagic Design, this will just install their software for you*. This menu is a **checklist**, so you can mark and install multiple options at once.
 
 # Apps you may not know
 ## Zen Browser
