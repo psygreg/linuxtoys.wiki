@@ -1,6 +1,6 @@
 # TL;DR
 
-The Gaming menu options install packages as displayed by themselves, some with tweaks which are elaborated upon in this page. This menu is a **checklist**, so you can mark and install multiple options at once.
+The Gaming menu options install packages as displayed by themselves, some with tweaks which are elaborated upon in this page. Flatpaks will be preferred for consistency - specially on Debian/Ubuntu-based systems - when viable and unproblematic. This menu is a **checklist**, so you can mark and install multiple options at once.
 
 # Apps and features you may not know
 
