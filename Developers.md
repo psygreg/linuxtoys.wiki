@@ -1,5 +1,5 @@
 # TL;DR
-Most of these will be installed as native packages as developers usually require accessing the host's shell, so flatpaks can be problematic. The **Jetbrains Menu** offers installers made by myself for their IDEs, and Java's has a menu that allows you to select any versions you may need. You can check OMB, NVM and Pyenv's documentation following their respective links below for usage instructions. The Unity Hub installer will only work in systems that are officially supported by Unity, and Godot Sharp and .NET SDK will only work on systems with a .NET SDK officially supported by Microsoft.
+Most of these will be installed as native packages as developers usually require accessing the host's shell, so flatpaks can be problematic - they will be adding the proper repositories for them as needed. The **Jetbrains Menu** offers installers made by myself for their IDEs, and Java's has a menu that allows you to select any versions you may need. You can check OMB, NVM and Pyenv's documentation following their respective links below for usage instructions. The Unity Hub installer will only work in systems that are officially supported by Unity, and Godot Sharp and .NET SDK will only work on systems with a .NET SDK officially supported by Microsoft.
 
 # Apps you may not know
 ## VSCodium 
