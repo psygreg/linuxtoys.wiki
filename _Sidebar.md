@@ -1,1 +1,1 @@
-Sponsor me on [Ko-fi](https://ko-fi.com/psygreg), it will be appreciated!
+Sponsor me on [Ko-fi](https://ko-fi.com/psygreg), it will be greatly appreciated!
