@@ -2,7 +2,7 @@
 
 The Gaming menu options install packages as displayed by themselves, some with tweaks which are elaborated upon in this page. This menu is a **checklist**, so you can mark and install multiple options at once.
 
-# Apps you may not know
+# Apps and features you may not know
 
 ## Lutris
 A game preservation platform and game launcher capable of running both Windows games through WINE and Proton and a lot - and I really mean a LOT - of emulators. The swiss army knife of gaming on Linux.
