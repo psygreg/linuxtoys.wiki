@@ -9,7 +9,7 @@ A telemetry-free build of Visual Studio Code, providing the same features as VS 
 A community-driven framework for managing Bash configuration, themes, and plugins, similar to Oh My Zsh.
 
 ## [NVM](https://github.com/nvm-sh/nvm)
-Node Version Manager; a command-line tool for installing, updating, and switching between multiple Node.js versions. Its installer also includes Yarn and NPM.
+Node Version Manager; a command-line tool for installing, updating, and switching between multiple Node.js versions. Its installer also includes Yarn and NPM for a complete environment.
 
 ## [Pyenv](https://github.com/pyenv/pyenv)
 A Python version manager that lets you easily install and switch between multiple Python interpreters and environments.
