@@ -13,3 +13,7 @@ Node Version Manager; a command-line tool for installing, updating, and switchin
 
 ## [Pyenv](https://github.com/pyenv/pyenv)
 A Python version manager that lets you easily install and switch between multiple Python interpreters and environments.
+
+# Specifics
+## Jetbrains Menu
+Jetbrains IDEs installed through it can be updated using their internal updater, but will require being executed with root in order to do so. You may close the program after updating and reopen as usual for normal usage afterwards.
