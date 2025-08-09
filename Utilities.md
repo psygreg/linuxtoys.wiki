@@ -1,5 +1,5 @@
 # TL;DR
-These apps will be installed as flatpaks when feasible to do so. Some of them are only distributed in that type of packaging. **Waydroid will not work properly with Nvidia graphics cards** - you may use your integrated graphics from the CPU if you have that.
+These apps will be installed as flatpaks when feasible to do so. Some of them are only distributed in that type of packaging. **Waydroid will not work properly with Nvidia graphics cards** - you may use your integrated graphics from the CPU if you have that - and will not be installed on OpenSUSE, which requires additional setup that is impossible to automate.
 
 # Apps you may not know
 ## GPU Screen Recorder
