@@ -32,7 +32,7 @@ A library containing a series of enhancements and tweaks for gaming using proces
 Valve's microcompositor that, among other things, allows you to upscale games using FSR. Ideally used through Lutris or Heroic for an easy time setting it up, this installer also includes all necessary flatpak runtimes.
 
 ## Mangohud & GOverlay
-Allows you to watch realtime statistics of your system's CPU, CPU and memory usage and temperature like RivaTuner/Afterburner on Windows. While Mangohud provides the HUD itself, GOverlay is used to set it up to your liking.
+Allows you to watch realtime statistics of your system's CPU, CPU and memory usage and temperature like RivaTuner/Afterburner on Windows. While Mangohud provides the HUD itself, GOverlay is used to set it up to your liking. This installer also includes all necessary flatpak runtimes.
 
 ## [Shader Booster](https://github.com/psygreg/shader-booster)
 A patch of my own authorship, that **increases the maximum shader cache size globally**, for any GPU - even integrated graphics! It will increase its maximum size from 2GB to 12GB, with patches provided for Nvidia (`modeset` and `nvidia-open`) and `mesa`-driven GPUs. Differently than other 'solutions' found on the internet, this does not disable cleanup, avoiding indefinite accumulation of shader caches. Also installed by Optimized Defaults.
