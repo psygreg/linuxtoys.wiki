@@ -44,3 +44,8 @@ A daemon that allows for better power management on hard drives. On desktops, th
 
 ## Ethtool (and tweaks)
 `ethtool` itself is a tool to manage networking on Linux, but here it serves a specific purpose: disabling the ethernet port if it's not in use. Small power savings on laptops add up, and we're going for all of them here. 
+
+# LinuxToys Atom-only
+
+## Automatic system updates
+Enables the automatic update feature with rpm-ostree. It's set to `stage` mode, which means it will silently download the updates and create a new deployment, which will be applied at the next boot. No need to worry about not rebooting for a while as well: the new deployment-in-waiting will be updated if you still didn't reboot.
