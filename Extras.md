@@ -56,8 +56,8 @@ While its name is a joke with WSL, Windows Subsystem for Linux, it's fundamental
 # LinuxToys Atom-only
 
 ## Automatic system updates
-Enables the automatic update feature with rpm-ostree. It's set to `stage` mode, which means it will silently download the updates and create a new deployment, which will be applied at the next boot. No need to worry about not rebooting for a while as well: the new deployment-in-waiting will be updated without issue if you still didn't reboot.
+Enables the automatic update feature with rpm-ostree. It's set to `stage` mode, which means it will silently download the updates and create a new deployment, which will be applied at the next boot. No need to worry about not rebooting for a while as well: the new deployment-in-waiting will be updated without issue if you still didn't reboot. Included in the Optimized Defaults for Atom.
 
 ## Kernel module signing for Secure Boot
-Set up using [silverblue-akmods-keys](https://github.com/CheariX/silverblue-akmods-keys) by CheariX. It will automatically sign kernel modules after installed: Nvidia drivers, VirtualBox, and all in between.
+Set up using [silverblue-akmods-keys](https://github.com/CheariX/silverblue-akmods-keys) by CheariX. It will automatically sign kernel modules after installed: Nvidia drivers, VirtualBox, and all in between. Included in the Optimized Defaults for Atom.
   
