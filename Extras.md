@@ -52,4 +52,12 @@ Adds `non-free` and `contrib` repository options to Debian, starting with Trixie
 
 ## LSW - Linux Subsystem for Windows
 While its name is a joke with WSL, Windows Subsystem for Linux, it's fundamentally a Windows hypervisor running on a docker (LinuxToys) or podman (LinuxToys Atom) container, with simplified controls displayed as icons in your app menu, so you will be able to use it even having no knowledge of docker container management. User prompts are kept at a minimum by getting RAM and CPU availability to the hypervisor by automatically calculating a share from the available resources - half the CPU threads, and a third of the RAM up to 16GB. For LinuxToys Atom and Fedora-based systems, you can't set a custom directory for the container due to SELinux policies.  
+
+# LinuxToys Atom-only
+
+## Automatic system updates
+Enables the automatic update feature with rpm-ostree. It's set to `stage` mode, which means it will silently download the updates and create a new deployment, which will be applied at the next boot. No need to worry about not rebooting for a while as well: the new deployment-in-waiting will be updated without issue if you still didn't reboot.
+
+## Kernel module signing for Secure Boot
+Set up using [silverblue-akmods-keys](https://github.com/CheariX/silverblue-akmods-keys) by CheariX. It will automatically sign kernel modules after installed: Nvidia drivers, VirtualBox, and all in between.
   
