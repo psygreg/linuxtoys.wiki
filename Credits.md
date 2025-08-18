@@ -1,0 +1,34 @@
+## Credits
+
+- [Lucidglyph](https://github.com/maximilionus/lucidglyph/tree/v0.11.0) by **Maximilionus**
+- [GRUB-btrfs](https://github.com/Antynea/grub-btrfs) by **Antynea**
+- [Pipewire Audio Capture plugin for OBS Studio](https://github.com/dimtpap/obs-pipewire-audio-capture) by **Dimitris Papaioanou**
+- [LACT](https://github.com/ilya-zlobintsev/LACT) by **Ilya Zlobintsev**
+- [Easy Effects](https://github.com/wwmm/easyeffects) by **Wellington Wallace**
+- [Mission Center](https://missioncenter.io)
+- [StreamController](https://github.com/StreamController/StreamController) by **'Core447'**
+- [PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) by **'Diolinux'**
+- [GPU Screen Recorder](https://git.dec05eba.com/?p=about) by **'dec05eba'**
+- [Distroshelf](https://github.com/ranfdev/DistroShelf) by **'Ranfdev'**
+- [MakeResolveDeb](https://www.danieltufvesson.com/makeresolvedeb) by **Daniel Tufvesson**
+- [DaVinciBox](https://github.com/zelikos/davincibox) by **Patrick Csikos**
+- [Darktable](https://www.darktable.org)
+- [Foliate](https://johnfactotum.github.io/foliate) by **John Factotum**
+- [Waydroid](https://waydro.id/)
+- [waydroid_scripts](https://github.com/casualsnek/waydroid_script) by **'casualsnek'**
+- [Custom Wine Builds](https://github.com/NelloKudo/WineBuilder) by **'NelloKudo'**
+- [LSFG-VK](https://github.com/PancakeTAS/lsfg-vk) by **'PancakeTAS'**
+- [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) by **Adnan Hodzic**
+- [Touchégg](https://github.com/JoseExposito/touchegg) by **José Expósito**
+- [Vinegar](https://vinegarhq.org/Home/index.html) by **the VinegarHQ team**
+- [xpadneo](https://github.com/atar-axis/xpadneo) by **Florian Dollinger**
+- [Chaotic AUR](https://aur.chaotic.cx/)
+- [Homebrew](https://brew.sh/)
+- [The CachyOS Team](https://github.com/CachyOS/linux-cachyos)
+- [Pyenv](https://github.com/pyenv)
+- [NVM-sh](https://github.com/nvm-sh)
+- [WiVRn](https://github.com/WiVRn)
+- [Oversteer](https://github.com/berarma/oversteer) by **Bernat**
+- [WinApps](https://github.com/winapps-org/winapps)
+- [Distrobox-Adv-Br](https://github.com/pedrohqb/distrobox-adv-br) by **'pedrohqb'**
+- And the Linux Community
