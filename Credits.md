@@ -1,4 +1,4 @@
-## Credits
+Thanks to all developers of these features brought to you by LinuxToys for their great work! **Consider sharing some love and making some much appreciated donations and contributions to them too :)**
 
 - [Lucidglyph](https://github.com/maximilionus/lucidglyph/tree/v0.11.0) by **Maximilionus**
 - [GRUB-btrfs](https://github.com/Antynea/grub-btrfs) by **Antynea**
