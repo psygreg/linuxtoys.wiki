@@ -31,5 +31,5 @@ Thanks to all developers of these features brought to you by LinuxToys for their
 - [WiVRn](https://github.com/WiVRn)
 - [Oversteer](https://github.com/berarma/oversteer) by **Bernat**
 - [WinApps](https://github.com/winapps-org/winapps)
-- [Distrobox-Adv-Br](https://github.com/pedrohqb/distrobox-adv-br) by **'pedrohqb'**
+- [Distrobox-Adv-Br](https://github.com/pedrohqb/distrobox-adv-br) by **Pedro Henrique Quitete Barreto**
 - And the Linux Community
