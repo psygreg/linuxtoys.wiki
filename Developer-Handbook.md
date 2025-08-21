@@ -70,8 +70,9 @@ LinuxToys supports multiple Linux distributions through a compatibility key syst
 The application is capable of detecting if it's being executed from within a container and hide or display certain options if that's the case depending on the corresponding header. This is also compatible with the `compat` keys.
 
 #### Examples
-- **`# nocontainer: invert`** - Displays script **only** in containerized environments
 - **`# nocontainer`** - Hides script in containerized environments
+- **`# nocontainer: ubuntu, debian`** - Hides script only in Ubuntu and Debian containers
+- **`# nocontainer: invert`** - Displays script **only** in containerized environments
 - **`# nocontainer: invert, debian`** - Displays script only in Debian containers
 
 ## Core Libraries
