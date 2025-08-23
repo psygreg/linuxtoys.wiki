@@ -22,4 +22,5 @@ A curated group of apps for gaming and qualiy-of-life on Linux. Included in this
 - **_Extension Manager_**
 - `gnome-software` for Ubuntu - for installation of flatpaks from a GUI
 
-- all listed in _italic_ are flatpaks.
+
+All features listed in _italic_ are **flatpaks**.
