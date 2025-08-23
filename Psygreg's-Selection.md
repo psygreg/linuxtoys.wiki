@@ -20,7 +20,7 @@ A curated group of apps for gaming and qualiy-of-life on Linux. Included in this
 ### Specifically for Gnome desktops - won't be applied for other desktops
 - `gnome-tweaks`
 - **_Extension Manager_**
-- `gnome-software` for Ubuntu - for installation of flatpaks from a GUI
+- `gnome-software` for **Ubuntu** - for installation of flatpaks from a GUI
 
 
 All features listed in _italic_ are **flatpaks**.
