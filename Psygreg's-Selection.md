@@ -10,7 +10,7 @@ A curated group of apps for gaming and qualiy-of-life on Linux. Included in this
 - **_Discord_**
 
 ### Gaming
-- **Steam* - native for Fedora/Arch and derivatives, flatpak for Debian/Ubuntu and derivatives and OpenSUSE; includes dependencies for controller settings (`steam-devices`)
+- **Steam** - native for Fedora/Arch and derivatives, flatpak for Debian/Ubuntu and derivatives and OpenSUSE; includes dependencies for controller settings (`steam-devices`)
 - **Heroic Games Launcher** - same as above
 - **Lutris** - same as above
 - **_ProtonPlus_**
