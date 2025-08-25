@@ -3,6 +3,7 @@ Thanks to all developers of these features brought to you by LinuxToys for their
 - [Fluent Icon Theme](https://github.com/vinceliuice/Fluent-icon-theme) by **Vince 'vinceliuice'**
 - [Lucidglyph](https://github.com/maximilionus/lucidglyph/tree/v0.11.0) by **Maximilionus**
 - [GRUB-btrfs](https://github.com/Antynea/grub-btrfs) by **Antynea**
+- [EarlyOOM](https://github.com/rfjakob/earlyoom) by **'rfjakob'**
 - [Pipewire Audio Capture plugin for OBS Studio](https://github.com/dimtpap/obs-pipewire-audio-capture) by **Dimitris Papaioanou**
 - [LACT](https://github.com/ilya-zlobintsev/LACT) by **Ilya Zlobintsev**
 - [Easy Effects](https://github.com/wwmm/easyeffects) by **Wellington Wallace**
