@@ -5,9 +5,6 @@ Most of these will be installed as native packages as developers usually require
 ## VSCodium 
 A telemetry-free build of Visual Studio Code, providing the same features as VS Code without Microsoft branding or tracking.
 
-## [OhMyBash](https://github.com/ohmybash/oh-my-bash)
-A community-driven framework for managing Bash configuration, themes, and plugins, similar to Oh My Zsh.
-
 ## [NVM](https://github.com/nvm-sh/nvm)
 Node Version Manager; a command-line tool for installing, updating, and switching between multiple Node.js versions. Its installer also includes Yarn and NPM for a complete environment.
 
