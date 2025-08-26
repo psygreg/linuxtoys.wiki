@@ -1,7 +1,7 @@
 # TL;DR
 The included resources in Optimized Defaults are:
 - [Shader Booster](https://github.com/psygreg/shader-booster)
-- Preload
+- EarlyOOM
 - Disabling split-lock mitigation
 - CachyOS-ported SystemD configuration files
 - Flatpak support if your system doesn't have it
