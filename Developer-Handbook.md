@@ -94,6 +94,15 @@ The `_install_` function automatically:
 - Installs missing packages using the appropriate method
 - Handles rpm-ostree systems with layered packages
 
+#### Flatpak Management
+```bash
+# Declare packages to install
+_flatpaks=(package1 package2 package3)
+_flatpak_
+```
+
+The `_flatpak_` function automatically installs each flatpak within the array with standard parameters (user level, Flathub repository).
+
 #### User Interface Functions
 ```bash
 # Request sudo password with GUI
