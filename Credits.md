@@ -34,4 +34,5 @@ Thanks to all developers of these features brought to you by LinuxToys for their
 - [Oversteer](https://github.com/berarma/oversteer) by **Bernat**
 - [WinApps](https://github.com/winapps-org/winapps)
 - [Distrobox-Adv-Br](https://github.com/pedrohqb/distrobox-adv-br) by **Pedro Henrique Quitete Barreto**
+- [Realtek RTL8821CE driver](https://github.com/tomaspinho/rtl8821ce) by **Tomás Pinho**
 - And the Linux Community
