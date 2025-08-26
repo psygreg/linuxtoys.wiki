@@ -28,6 +28,7 @@ Thanks to all developers of these features brought to you by LinuxToys for their
 - [Chaotic AUR](https://aur.chaotic.cx/)
 - [Homebrew](https://brew.sh/)
 - [The CachyOS Team](https://github.com/CachyOS/linux-cachyos)
+- [Arch-Update](https://github.com/Antiz96/arch-update) by **Robin Candau**
 - [Fight Flash Fraud](https://github.com/AltraMayor/f3) by **Michel Machado**
 - [Pyenv](https://github.com/pyenv)
 - [NVM-sh](https://github.com/nvm-sh)
