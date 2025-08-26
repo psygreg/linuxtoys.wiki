@@ -2,6 +2,7 @@ A curated group of apps for gaming and qualiy-of-life on Linux. Included in this
 
 ### Quality of Life
 - `flatpak` and **Flathub** repository for systems that don't ship those by default
+- **_Bazaar_** app store
 - **_Flatseal_**
 - **_Mission Center_**
 - **VLC** multi-format media player
