@@ -93,7 +93,7 @@ The `_install_` function automatically:
 - Checks if packages are already installed
 - Installs missing packages using the appropriate method
 - Handles rpm-ostree systems with layered packages
-- Unsets the `_packages` variable, allowing it to be used multiple times in the same script if needed
+- Unsets the `_packages` variable on completion, allowing it to be used multiple times in the same script if needed
 
 #### Flatpak Management
 ```bash
@@ -102,7 +102,7 @@ _flatpaks=(package1 package2 package3)
 _flatpak_
 ```
 
-The `_flatpak_` function automatically installs each flatpak within the array with standard parameters (user level, Flathub repository). It will also unset `_flatpaks` after completion, allowing you to use it multiple times in the same script if needed.
+The `_flatpak_` function automatically installs each flatpak within the array with standard parameters (user level, Flathub repository). It will also unset `_flatpaks` on completion, allowing you to use it multiple times in the same script if needed.
 
 #### User Interface Functions
 ```bash
