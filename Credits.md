@@ -1,6 +1,7 @@
 Thanks to all developers of these features brought to you by LinuxToys for their great work! **Consider sharing some love and making some much appreciated donations and contributions to them too :)**
 
 - [Fluent Icon Theme](https://github.com/vinceliuice/Fluent-icon-theme) by **Vince 'vinceliuice'**
+- [Bazaar](https://github.com/kolunmi/bazaar) by **Adam Masciola**
 - [Lucidglyph](https://github.com/maximilionus/lucidglyph/tree/v0.11.0) by **Maximilionus**
 - [GRUB-btrfs](https://github.com/Antynea/grub-btrfs) by **Antynea**
 - [EarlyOOM](https://github.com/rfjakob/earlyoom) by **'rfjakob'**
