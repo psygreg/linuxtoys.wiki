@@ -183,6 +183,8 @@ source "$SCRIPT_DIR/../../libs/lang/${langfile}.lib"
 zenity --question --text "$translation_key" --width 360 --height 300
 ```
 
+There is a standardized key for removal dialogs in `$msg288`. You must declare `LT_PROGRAM=name` in script start, then you can use it.
+
 #### Adding Translations
 1. Add translation keys to all language JSON files
 2. Use translation keys in script descriptions: `# description: app_desc`
