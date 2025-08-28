@@ -31,6 +31,6 @@ pdefaults
 - First line must be: `# LinuxToys Manifest File`
 - List items one per line (scripts, packages, or flatpaks)
 - Items can be out of order
-- Lines starting with # are comments
+- Lines starting with `#` are comments
 - Empty lines are ignored
 - Parser priority: Scripts > Packages > Flatpaks
