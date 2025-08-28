@@ -37,4 +37,5 @@ Thanks to all developers of these features brought to you by LinuxToys for their
 - [WinApps](https://github.com/winapps-org/winapps)
 - [Distrobox-Adv-Br](https://github.com/pedrohqb/distrobox-adv-br) by **Pedro Henrique Quitete Barreto**
 - [Realtek RTL8821CE driver](https://github.com/tomaspinho/rtl8821ce) by **Tomás Pinho**
+- [Topgrade](https://github.com/topgrade-rs/topgrade)
 - And the Linux Community
