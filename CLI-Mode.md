@@ -6,7 +6,7 @@ and technicians to automate installations using manifest files.
 - Automatic detection and installation of flatpaks
 - Execution of LinuxToys scripts
 - Custom manifest file support with validation
-- Cross-platform package manager support (apt, dnf, pacman, zypper, rpm-ostree)
+- Cross-platform package manager support (`apt`, `dnf`, `pacman`, `zypper`, `rpm-ostree`)
 
 ## CLI Mode Usage:
 ```
