@@ -28,7 +28,7 @@ org.mozilla.firefox
 pdefaults
 ```
 
-- First line must be: # LinuxToys Manifest File
+- First line must be: `# LinuxToys Manifest File`
 - List items one per line (scripts, packages, or flatpaks)
 - Items can be out of order
 - Lines starting with # are comments
