@@ -192,7 +192,7 @@ There are some standard message keys that you can use for simple dialogs.
 - `$notdomsg`: "_Nothing to do._"
 
 **Standard removal dialog**
-- `$rmmsg`: "You already have `$LT_PROGRAM` installed. Do you wish to remove it?"
+- `$rmmsg`: "_You already have `$LT_PROGRAM` installed. Do you wish to remove it?_"
 
 Requires setting a `LT_PROGRAM` variable beforehand. 
 
