@@ -183,7 +183,18 @@ source "$SCRIPT_DIR/../../libs/lang/${langfile}.lib"
 zenity --question --text "$translation_key" --width 360 --height 300
 ```
 
-There is a standardized key for removal dialogs in `$msg288`. You must declare `LT_PROGRAM="name"` in script start, then you can use it.
+There are some standard message keys that you can use for simple dialogs.
+- `$finishmsg`: "_Operations completed._"
+- `$rebootmsg`: "_Installation complete. Reboot for changes to take effect._"
+- `$cancelmsg`: "_Cancel_"
+- `$incompatmsg`: "_Your operating system is not compatible._"
+- `$abortmsg`: "_Operation cancelled by the user._"
+- `$notdomsg`: "_Nothing to do._"
+
+**Standard removal dialog**
+- `$rmmsg`: "You already have `$LT_PROGRAM` installed. Do you wish to remove it?"
+
+Requires setting a `LT_PROGRAM` variable beforehand. 
 
 #### Adding Translations
 1. Add translation keys to all language JSON files
