@@ -24,6 +24,8 @@ Thanks to all developers of these features brought to you by LinuxToys for their
 - [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) by **Adnan Hodzic**
 - [Touchégg](https://github.com/JoseExposito/touchegg) by **José Expósito**
 - [Vinegar](https://vinegarhq.org/Home/index.html) by **the VinegarHQ team**
+- [OpenRazer](https://openrazer.github.io)
+- [Piper/libratbag](https://github.com/libratbag/piper)
 - [xpadneo](https://github.com/atar-axis/xpadneo) by **Florian Dollinger**
 - [Chaotic AUR](https://aur.chaotic.cx/)
 - [Homebrew](https://brew.sh/)
