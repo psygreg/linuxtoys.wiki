@@ -1,1 +1,1 @@
-Now available on our [official website](https://linuxtoys.luminhost.xyz/knowledgebase.html) with translations!
+Now available on our [official website](https://linux.toys/knowledgebase.html) with translations!
